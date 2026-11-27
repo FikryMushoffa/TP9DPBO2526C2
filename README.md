@@ -137,4 +137,6 @@ TP9DPBO2526C2/
 
 ## Dokumentasi
 
-[Screenrecord Demo Aplikasi (`dokumentasi/Record.mp4`)](dokumentasi/Record.mp4)
+https://github.com/user-attachments/assets/f5af17a1-945d-4b4c-a2a5-487000fb0e09
+
+
